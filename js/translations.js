@@ -1297,11 +1297,11 @@ export const MENU_DICTIONARY = {
         "es": "Frutos secos",
         "ua": "Горішки"
     },
-    "Brumble": {
-        "en": "Brumble",
-        "de": "Brumble",
-        "fr": "Brumble",
-        "es": "Brumble",
+    "Bramble": {
+        "en": "Bramble",
+        "de": "Bramble",
+        "fr": "Bramble",
+        "es": "Bramble",
         "ua": "Брамбл"
     },
     "Gin / likier jeżynowy / syrop cukrowy / sok z cytryny": {
@@ -1437,11 +1437,11 @@ export const MENU_DICTIONARY = {
         "es": "Zumo NFC",
         "ua": "Сік прямого віджиму (NFC)"
     },
-    "Belvedere Forrest": {
-        "en": "Belvedere Forrest",
-        "de": "Belvedere Forrest",
-        "fr": "Belvedere Forrest",
-        "es": "Belvedere Forrest",
+    "Belvedere Forest": {
+        "en": "Belvedere Forest",
+        "de": "Belvedere Forest",
+        "fr": "Belvedere Forest",
+        "es": "Belvedere Forest",
         "ua": "Бельведер Форест"
     },
     "Macallan 15YO Double Cask": {
@@ -1542,117 +1542,68 @@ export const MENU_DICTIONARY = {
         "es": "tónica rosa",
         "ua": "рожевий тонік"
     },
-    "GWARNA JESIEŃ 2026 (Koktajle Autorskie)": {
-        "en": "GWAR AUTUMN 2026 (Signature Cocktails)",
-        "de": "GWAR HERBST 2026 (Signature-Cocktails)",
-        "fr": "AUTOMNE GWAR 2026 (Cocktails Signature)",
-        "es": "OTOÑO GWAR 2026 (Cócteles de Autor)",
-        "ua": "ГВАРНА ОСІНЬ 2026 (Авторські коктейлі)"
+    "GWARNA ZIMA 2026/27": {
+        "en": "GWAR WINTER 2026/27",
+        "de": "GWAR WINTER 2026/27",
+        "fr": "HIVER GWAR 2026/27",
+        "es": "INVIERNO GWAR 2026/27",
+        "ua": "ЗИМА У GWAR 2026/27"
     },
-    "Golden Hour": {
-        "en": "Golden Hour",
-        "de": "Golden Hour",
-        "fr": "Golden Hour",
-        "es": "Golden Hour",
-        "ua": "Золота година"
+    "Gin / likier z kwiatu bzu / syrop rozmarynowy / sok z grejpfruta / sour / bitter pomarańczowy": {
+        "en": "Gin / elderflower liqueur / rosemary syrup / grapefruit juice / sour mix / orange bitters",
+        "de": "Gin / Holunderblütenlikör / Rosmarinsirup / Grapefruitsaft / Sour Mix / Orangenbitter",
+        "fr": "Gin / liqueur de fleur de sureau / sirop de romarin / jus de pamplemousse / mix sour / bitter à l’orange",
+        "es": "Ginebra / licor de flor de saúco / sirope de romero / zumo de pomelo / mezcla sour / bíter de naranja",
+        "ua": "Джин / лікер із квітів бузини / розмариновий сироп / грейпфрутовий сік / сауер-мікс / апельсиновий бітер"
     },
-    "Gin blood orange / Triple Sec / purée z marakui / syrop blood orange / sour / bitter pomarańczowy": {
-        "en": "Blood orange gin / Triple Sec / passion fruit purée / blood orange syrup / sour / orange bitters",
-        "de": "Blutorangen-Gin / Triple Sec / Maracujapüree / Blutorangensirup / Sour / Orangenbitter",
-        "fr": "Gin à l'orange sanguine / Triple Sec / purée de fruit de la passion / sirop d'orange sanguine / sour / bitter à l'orange",
-        "es": "Ginebra de naranja sanguina / Triple Sec / puré de maracuyá / sirope de naranja sanguina / sour / bitter de naranja",
-        "ua": "Джин з червоним апельсином / Triple Sec / пюре маракуї / сироп червоного апельсина / сауер / апельсиновий біттер"
+    "Ciemny rum / purée gruszkowe / sour / bitter śliwkowy / sok jabłko-gruszka": {
+        "en": "Dark rum / pear purée / sour mix / plum bitters / apple and pear juice",
+        "de": "Dunkler Rum / Birnenpüree / Sour Mix / Pflaumenbitter / Apfel-Birnen-Saft",
+        "fr": "Rhum brun / purée de poire / mix sour / bitter à la prune / jus de pomme et de poire",
+        "es": "Ron oscuro / puré de pera / mezcla sour / bíter de ciruela / zumo de manzana y pera",
+        "ua": "Темний ром / грушеве пюре / сауер-мікс / сливовий бітер / яблучно-грушевий сік"
     },
-    "Cherry Blossom": {
-        "en": "Cherry Blossom",
-        "de": "Cherry Blossom",
-        "fr": "Cherry Blossom",
-        "es": "Cherry Blossom",
-        "ua": "Вишневий цвіт"
+    "Bacardi Spiced / Martini Fiero / purée i syrop żurawinowy / sour / tonik różowy": {
+        "en": "Bacardi Spiced / Martini Fiero / cranberry purée and syrup / sour mix / pink tonic",
+        "de": "Bacardi Spiced / Martini Fiero / Cranberrypüree und -sirup / Sour Mix / Pink Tonic",
+        "fr": "Bacardi Spiced / Martini Fiero / purée et sirop de canneberge / mix sour / tonic rose",
+        "es": "Bacardi Spiced / Martini Fiero / puré y sirope de arándano rojo / mezcla sour / tónica rosa",
+        "ua": "Bacardi Spiced / Martini Fiero / журавлинне пюре та сироп / сауер-мікс / рожевий тонік"
     },
-    "Bacardi Spiced / herbata czarna / wiśniówka / Martini Fiero / syrop czereśniowy / sour": {
-        "en": "Bacardi Spiced / black tea / cherry liqueur / Martini Fiero / sweet cherry syrup / sour",
-        "de": "Bacardi Spiced / Schwarztee / Kirschlikör / Martini Fiero / Süßkirschsirup / Sour",
-        "fr": "Bacardi Spiced / thé noir / liqueur de cerise / Martini Fiero / sirop de cerise / sour",
-        "es": "Bacardi Spiced / té negro / licor de guinda / Martini Fiero / sirope de cereza / sour",
-        "ua": "Bacardi Spiced / чорний чай / вишнівка / Martini Fiero / черешневий сироп / сауер"
+    "Złoty rum / purée wiśniowe / purée jagodowe / syrop waniliowy / sok z limonki / białko / bitter kardamonowy": {
+        "en": "Gold rum / sour cherry purée / blueberry purée / vanilla syrup / lime juice / egg white / cardamom bitters",
+        "de": "Goldener Rum / Sauerkirschpüree / Heidelbeerpüree / Vanillesirup / Limettensaft / Eiweiß / Kardamombitter",
+        "fr": "Rhum ambré / purée de griotte / purée de myrtille / sirop de vanille / jus de citron vert / blanc d’œuf / bitter à la cardamome",
+        "es": "Ron dorado / puré de guinda / puré de arándanos / sirope de vainilla / zumo de lima / clara de huevo / bíter de cardamomo",
+        "ua": "Золотий ром / вишневе пюре / чорничне пюре / ванільний сироп / сік лайма / яєчний білок / кардамоновий бітер"
     },
-    "Jesień na poziomie": {
-        "en": "Wild Strawberry Autumn",
-        "de": "Walderdbeer-Herbst",
-        "fr": "Automne des fraises des bois",
-        "es": "Otoño de fresas silvestres",
-        "ua": "Осінь на суничках"
+    "Wódka gorzka pomarańcza / Fireball / likier z kwiatu bzu / syrop mandarynkowy / sok pomarańczowy / sour": {
+        "en": "Bitter orange vodka / Fireball / elderflower liqueur / mandarin syrup / orange juice / sour mix",
+        "de": "Bitterorangenwodka / Fireball / Holunderblütenlikör / Mandarinensirup / Orangensaft / Sour Mix",
+        "fr": "Vodka à l’orange amère / Fireball / liqueur de fleur de sureau / sirop de mandarine / jus d’orange / mix sour",
+        "es": "Vodka de naranja amarga / Fireball / licor de flor de saúco / sirope de mandarina / zumo de naranja / mezcla sour",
+        "ua": "Горілка зі смаком гіркого апельсина / Fireball / лікер із квітів бузини / мандариновий сироп / апельсиновий сік / сауер-мікс"
     },
-    "Wódka poziomkowa / Aperitivo Eden / likier z czarnego bzu / syrop poziomkowy / sour / tonik różowy": {
-        "en": "Wild strawberry vodka / Aperitivo Eden / elderflower liqueur / wild strawberry syrup / sour / pink tonic",
-        "de": "Walderdbeer-Wodka / Aperitivo Eden / Holunderblütenlikör / Walderdbeersirup / Sour / rosa Tonic",
-        "fr": "Vodka aux fraises des bois / Aperitivo Eden / liqueur de fleur de sureau / sirop de fraises des bois / sour / tonic rose",
-        "es": "Vodka de fresa silvestre / Aperitivo Eden / licor de flor de saúco / sirope de fresa silvestre / sour / tónica rosa",
-        "ua": "Сунична горілка / Aperitivo Eden / лікер з бузини / суничний сироп / сауер / рожевий тонік"
+    "Ciemny rum / Maraschino / syrop szarlotka / sok jabłkowy tłoczony / sour": {
+        "en": "Dark rum / Maraschino / apple pie syrup / pressed apple juice / sour mix",
+        "de": "Dunkler Rum / Maraschino / Apfelkuchensirup / gepresster Apfelsaft / Sour Mix",
+        "fr": "Rhum brun / Maraschino / sirop de tarte aux pommes / jus de pomme pressé / mix sour",
+        "es": "Ron oscuro / Maraschino / sirope de tarta de manzana / zumo de manzana prensado / mezcla sour",
+        "ua": "Темний ром / Maraschino / сироп зі смаком яблучного пирога / яблучний сік прямого віджиму / сауер-мікс"
     },
-    "Jagodzianki": {
-        "en": "Blueberry Buns",
-        "de": "Heidelbeerbrötchen",
-        "fr": "Brioches aux myrtilles",
-        "es": "Bollos de arándanos",
-        "ua": "Ягідні булочки"
-    },
-    "Gin / Aperitivo Eden / purée borówkowe / syrop poziomkowy / syrop z yuzu / sok z limonki / Prosecco": {
-        "en": "Gin / Aperitivo Eden / blueberry purée / wild strawberry syrup / yuzu syrup / lime juice / Prosecco",
-        "de": "Gin / Aperitivo Eden / Heidelbeerpüree / Walderdbeersirup / Yuzusirup / Limettensaft / Prosecco",
-        "fr": "Gin / Aperitivo Eden / purée de myrtilles / sirop de fraises des bois / sirop de yuzu / jus de lime / Prosecco",
-        "es": "Ginebra / Aperitivo Eden / puré de arándanos / sirope de fresa silvestre / sirope de yuzu / zumo de lima / Prosecco",
-        "ua": "Джин / Aperitivo Eden / чорничне пюре / суничний сироп / сироп юдзу / сік лайма / Просекко"
-    },
-    "Pamiętasz, była jesień": {
-        "en": "Remember, It Was Autumn",
-        "de": "Weißt du noch, es war Herbst",
-        "fr": "Tu te souviens, c'était l'automne",
-        "es": "¿Recuerdas? Era otoño",
-        "ua": "Пам'ятаєш, була осінь"
-    },
-    "Wódka śliwkowa / gin / syrop falernum / purée śliwkowe / sour / Prosecco": {
-        "en": "Plum vodka / gin / falernum syrup / plum purée / sour / Prosecco",
-        "de": "Pflaumenwodka / Gin / Falernum-Sirup / Pflaumenpüree / Sour / Prosecco",
-        "fr": "Vodka à la prune / gin / sirop de falernum / purée de prune / sour / Prosecco",
-        "es": "Vodka de ciruela / ginebra / sirope de falernum / puré de ciruela / sour / Prosecco",
-        "ua": "Сливова горілка / джин / сироп фалернум / сливове пюре / сауер / Просекко"
-    },
-    "Fall for Me": {
-        "en": "Fall for Me",
-        "de": "Fall for Me",
-        "fr": "Fall for Me",
-        "es": "Fall for Me",
-        "ua": "Закохайся в мене"
-    },
-    "Bacardi Spiced / sok z pigwy / syrop Earl Grey / herbata Earl Grey / sour / bitter pomarańczowy": {
-        "en": "Bacardi Spiced / quince juice / Earl Grey syrup / Earl Grey tea / sour / orange bitters",
-        "de": "Bacardi Spiced / Quittensaft / Earl-Grey-Sirup / Earl-Grey-Tee / Sour / Orangenbitter",
-        "fr": "Bacardi Spiced / jus de coing / sirop Earl Grey / thé Earl Grey / sour / bitter à l'orange",
-        "es": "Bacardi Spiced / zumo de membrillo / sirope Earl Grey / té Earl Grey / sour / bitter de naranja",
-        "ua": "Bacardi Spiced / сік айви / сироп Earl Grey / чай Earl Grey / сауер / апельсиновий біттер"
-    },
-    "Nokturn": {
-        "en": "Nocturne",
-        "de": "Nocturne",
-        "fr": "Nocturne",
-        "es": "Nocturno",
-        "ua": "Ноктюрн"
-    },
-    "Gin / Sambuca / czarny syrop cukrowy / syrop falernum / sok z limonki / piwo imbirowe": {
-        "en": "Gin / Sambuca / black sugar syrup / falernum syrup / lime juice / ginger beer",
-        "de": "Gin / Sambuca / schwarzer Zuckersirup / Falernum-Sirup / Limettensaft / Ginger Beer",
-        "fr": "Gin / Sambuca / sirop de sucre noir / sirop de falernum / jus de lime / ginger beer",
-        "es": "Ginebra / Sambuca / sirope de azúcar negro / sirope de falernum / zumo de lima / ginger beer",
-        "ua": "Джин / Самбука / чорний цукровий сироп / сироп фалернум / сік лайма / імбирне пиво"
+    "Gin / syrop czereśniowy / napar z hibiskusa / sour / tonik różowy": {
+        "en": "Gin / sweet cherry syrup / hibiscus infusion / sour mix / pink tonic",
+        "de": "Gin / Süßkirschsirup / Hibiskusaufguss / Sour Mix / Pink Tonic",
+        "fr": "Gin / sirop de cerise douce / infusion d’hibiscus / mix sour / tonic rose",
+        "es": "Ginebra / sirope de cereza dulce / infusión de hibisco / mezcla sour / tónica rosa",
+        "ua": "Джин / сироп із черешні / настій гібіскуса / сауер-мікс / рожевий тонік"
     },
     "W każdą środę, przy zamówieniu koktajlu autorskiego, drugi taki sam za złotówkę!": {
-        "en": "Every Wednesday: order a signature cocktail and get a second one for 1 PLN!",
-        "de": "Jeden Mittwoch: Bestelle einen Signature-Cocktail und erhalte einen zweiten für 1 PLN!",
-        "fr": "Chaque mercredi : pour un cocktail signature commandé, le deuxième à 1 PLN !",
-        "es": "Cada miércoles: pide un cóctel de autor y el segundo te cuesta 1 PLN!",
-        "ua": "Щосереди: замовте авторський коктейль і отримайте другий такий самий за 1 злотий!"
+        "en": "Every Wednesday, order a signature cocktail and get another of the same kind for 1 PLN!",
+        "de": "Jeden Mittwoch gibt es zum Signature-Cocktail einen zweiten gleichen für 1 PLN!",
+        "fr": "Chaque mercredi, commandez un cocktail signature et profitez du même cocktail à 1 PLN pour le deuxième !",
+        "es": "Cada miércoles, pide un cóctel de autor y llévate otro igual por 1 PLN.",
+        "ua": "Щосереди замовляйте авторський коктейль і отримуйте другий такий самий за 1 злотий!"
     },
     "Aperol Grzany": {
         "en": "Mulled Aperol",
@@ -1772,13 +1723,6 @@ export const MENU_DICTIONARY = {
         "fr": "Jus de pamplemousse NFC",
         "es": "Zumo de pomelo NFC",
         "ua": "Грейпфрутовий сік NFC"
-    },
-    "Sok NFC Żurawina": {
-        "en": "NFC cranberry juice",
-        "de": "NFC-Cranberrysaft",
-        "fr": "Jus de canneberge NFC",
-        "es": "Zumo de arándano rojo NFC",
-        "ua": "Журавлинний сік NFC"
     },
     "w oliwie czosnkowo-ziołowej": {
         "en": "in garlic and herb olive oil",
