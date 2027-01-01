@@ -147,7 +147,12 @@ function handleDecision(data) {
         : `Niestety nie możemy przyjąć Twojej rezerwacji na ${r.day} ${r.time}.${reason}\n\nGWAR`,
       MAIL_OPTIONS
     );
-    PropertiesService.getScriptProperties().setProperty(sentKey, new Date().toISOString());
+    try {
+      PropertiesService.getScriptProperties().setProperty(sentKey, new Date().toISOString());
+    } catch (error) {
+      // Mail już wyszedł, więc odpowiedź nie może brzmieć ERROR (Gwarify uznałoby, że nic nie poszło).
+      console.error("Zapis znacznika: " + error);
+    }
 
     try {
       const verdict = confirmed ? "potwierdzona" : "odrzucona";

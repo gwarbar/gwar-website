@@ -8,12 +8,13 @@ const code = readFileSync(new URL("../google_script_code.js", import.meta.url), 
 const KEY = "k".repeat(40)
 const API = "https://gwarify.example/api"
 
-function load({ gwarify = { code: 200, body: { id: 5, url: "https://gwarify.example/#reservations?id=5", onShift: ["Ania", "Olek"] } }, properties, failMail = () => false } = {}) {
+function load({ gwarify = { code: 200, body: { id: 5, url: "https://gwarify.example/#reservations?id=5", onShift: ["Ania", "Olek"] } }, properties, failMail = () => false, failStore = false } = {}) {
     const mails = []
     const requests = []
     const log = []
     const store = new Map(Object.entries(properties ?? { GWARIFY_URL: API, GWARIFY_KEY: KEY }))
     const context = vm.createContext({
+        console: { error: () => {} },
         GmailApp: {
             sendEmail: (to, subject, body, options) => {
                 if (failMail(to)) throw new Error("mail failed")
@@ -30,7 +31,7 @@ function load({ gwarify = { code: 200, body: { id: 5, url: "https://gwarify.exam
             }
         },
         PropertiesService: {
-            getScriptProperties: () => ({ getProperty: (k) => store.get(k) ?? null, setProperty: (k, v) => store.set(k, v) })
+            getScriptProperties: () => ({ getProperty: (k) => store.get(k) ?? null, setProperty: (k, v) => { if (failStore) throw new Error("quota"); store.set(k, v) } })
         },
         LockService: { getScriptLock: () => ({ waitLock: () => {}, releaseLock: () => {} }) },
         ContentService: { MimeType: { TEXT: "text" }, createTextOutput: (text) => ({ text, setMimeType() { return this } }) },
@@ -140,4 +141,10 @@ test("opening an old confirmation link sends nothing", () => {
     const script = load()
     script.get({ confirm: "1", email: "obcy@example.test", date: "2027-01-08", time: "19:00" })
     assert.equal(script.mails.length, 0)
+})
+
+test("once the guest mail is out the answer is never ERROR", () => {
+    const script = load({ failStore: true })
+    assert.equal(script.post(decision()), "OK")
+    assert.equal(script.mails.length, 2)
 })
