@@ -157,3 +157,13 @@ test("whatever goes wrong while saving, both mails still go, at worst without na
     assert.equal(odd.post(guest), "OK")
     assert.doesNotMatch(whatsapp(odd.mails[0].body), /Na zmianie/)
 })
+
+test("cancelling a confirmed reservation is mailed as a withdrawal", () => {
+    const script = load()
+    script.post(decision({ decision: "cancelled", reason: "awaria", wasConfirmed: true }))
+    assert.equal(script.mails[0].subject, "Rezerwacja odwołana")
+    assert.match(script.mails[0].body, /Twoja rezerwacja na 2027-01-08 19:00 została odwołana\./)
+    assert.match(script.mails[0].body, /Powód: awaria/)
+    assert.doesNotMatch(script.mails[0].body, /nie możemy przyjąć/)
+    assert.match(script.mails[1].subject, /odwołana/)
+})

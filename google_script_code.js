@@ -139,13 +139,17 @@ function handleDecision(data) {
     const r = data.reservation;
     const confirmed = data.decision === "confirmed";
     const reason = data.reason ? `\n\nPowód: ${data.reason}` : "";
+    // Po wcześniejszym potwierdzeniu to odwołanie, nie odrzucenie.
+    const refused = data.wasConfirmed ? "odwołana" : "odrzucona";
 
     GmailApp.sendEmail(
       r.email,
-      confirmed ? "Rezerwacja potwierdzona" : "Rezerwacja odrzucona",
+      confirmed ? "Rezerwacja potwierdzona" : `Rezerwacja ${refused}`,
       confirmed
         ? `Twoja rezerwacja została potwierdzona.\n\nZapraszamy ${r.day} ${r.time}.\n\nDo zobaczenia!\nGWAR`
-        : `Niestety nie możemy przyjąć Twojej rezerwacji na ${r.day} ${r.time}.${reason}\n\nGWAR`,
+        : data.wasConfirmed
+          ? `Twoja rezerwacja na ${r.day} ${r.time} została odwołana.${reason}\n\nGWAR`
+          : `Niestety nie możemy przyjąć Twojej rezerwacji na ${r.day} ${r.time}.${reason}\n\nGWAR`,
       MAIL_OPTIONS
     );
     try {
@@ -156,7 +160,7 @@ function handleDecision(data) {
     }
 
     try {
-      const verdict = confirmed ? "potwierdzona" : "odrzucona";
+      const verdict = confirmed ? "potwierdzona" : refused;
       GmailApp.sendEmail(
         ADMIN_EMAIL,
         `Rezerwacja ${verdict} – ${r.day} ${r.time} – ${r.guestName}`,
