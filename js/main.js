@@ -141,6 +141,14 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
+    // DATE: no past dates (guests often typed their birth date). "Today" is counted in Krakow time.
+    const dateInput = document.getElementById('date');
+    if (dateInput) {
+        dateInput.min = new Intl.DateTimeFormat('en-CA', {
+            timeZone: 'Europe/Warsaw', year: 'numeric', month: '2-digit', day: '2-digit'
+        }).format(new Date());
+    }
+
     // PAX TOGGLE LOGIC
     const paxSelect = document.getElementById('pax-select');
     const paxInput = document.getElementById('pax-input');
