@@ -49,7 +49,7 @@ function handleReservation(data) {
     commentLine;
 
   if (saved) {
-    const shift = saved.onShift && saved.onShift.length ? `\nNa zmianie: ${saved.onShift.join(", ")}` : "";
+    const shift = Array.isArray(saved.onShift) && saved.onShift.length ? `\nNa zmianie: ${saved.onShift.join(", ")}` : "";
     whatsappMessage +=
       `\n${shift}` +
       `\nPotwierdź w Gwarify: ${saved.url}` +
@@ -82,15 +82,16 @@ function handleReservation(data) {
 
 /** Zapis w Gwarify. Zwraca {url, onShift} albo null (brak ustawień, błąd) - maile idą i tak. */
 function sendToGwarify(data) {
-  const url = property("GWARIFY_URL");
-  const key = property("GWARIFY_KEY");
-  if (!url || !key) return null;
-
-  const headers = { "x-website-key": key };
-  const basic = property("GWARIFY_BASIC_AUTH");
-  if (basic) headers.Authorization = "Basic " + Utilities.base64Encode(basic);
-
+  // Cokolwiek tu padnie, maile i tak mają wyjść - dlatego wszystko jest w try.
   try {
+    const url = property("GWARIFY_URL");
+    const key = property("GWARIFY_KEY");
+    if (!url || !key) return null;
+
+    const headers = { "x-website-key": key };
+    const basic = property("GWARIFY_BASIC_AUTH");
+    if (basic) headers.Authorization = "Basic " + Utilities.base64Encode(basic);
+
     const response = UrlFetchApp.fetch(`${url}/website/reservations`, {
       method: "post",
       contentType: "application/json",

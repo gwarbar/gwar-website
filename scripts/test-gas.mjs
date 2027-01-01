@@ -8,7 +8,7 @@ const code = readFileSync(new URL("../google_script_code.js", import.meta.url), 
 const KEY = "k".repeat(40)
 const API = "https://gwarify.example/api"
 
-function load({ gwarify = { code: 200, body: { id: 5, url: "https://gwarify.example/#reservations?id=5", onShift: ["Ania", "Olek"] } }, properties, failMail = () => false, failStore = false } = {}) {
+function load({ gwarify = { code: 200, body: { id: 5, url: "https://gwarify.example/#reservations?id=5", onShift: ["Ania", "Olek"] } }, properties, failMail = () => false, failStore = false, failRead = false } = {}) {
     const mails = []
     const requests = []
     const log = []
@@ -31,7 +31,7 @@ function load({ gwarify = { code: 200, body: { id: 5, url: "https://gwarify.exam
             }
         },
         PropertiesService: {
-            getScriptProperties: () => ({ getProperty: (k) => store.get(k) ?? null, setProperty: (k, v) => { if (failStore) throw new Error("quota"); store.set(k, v) } })
+            getScriptProperties: () => ({ getProperty: (k) => { if (failRead) throw new Error("properties down"); return store.get(k) ?? null }, setProperty: (k, v) => { if (failStore) throw new Error("quota"); store.set(k, v) } })
         },
         LockService: { getScriptLock: () => ({ waitLock: () => {}, releaseLock: () => {} }) },
         ContentService: { MimeType: { TEXT: "text" }, createTextOutput: (text) => ({ text, setMimeType() { return this } }) },
@@ -147,4 +147,13 @@ test("once the guest mail is out the answer is never ERROR", () => {
     const script = load({ failStore: true })
     assert.equal(script.post(decision()), "OK")
     assert.equal(script.mails.length, 2)
+})
+
+test("whatever goes wrong while saving, both mails still go, at worst without names", () => {
+    const broken = load({ failRead: true })
+    assert.equal(broken.post(guest), "OK")
+    assert.equal(broken.mails.length, 2)
+    const odd = load({ gwarify: { code: 200, body: { id: 5, url: "u", onShift: "x" } } })
+    assert.equal(odd.post(guest), "OK")
+    assert.doesNotMatch(whatsapp(odd.mails[0].body), /Na zmianie/)
 })
